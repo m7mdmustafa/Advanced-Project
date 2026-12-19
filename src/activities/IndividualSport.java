@@ -18,10 +18,11 @@ public class IndividualSport extends SportsActivity {
 
         super(id, name, coach, capacity, baseFee);
 
+        //input validation for sessionsPerWeek
         if (sessionsPerWeek <= 0) {
-            throw new IllegalArgumentException(
+            throw new IllegalArgumentException(      
                 "Sessions per week must be greater than zero."
-            );
+            );                     // why illegal argument exception? because if the sessions per week is less than or equal to zero, it is not a valid value for the attribute. The number of sessions per week should be a positive integer, as it represents how many times the individual sport activity occurs in a week.
         }
 
         this.sessionsPerWeek = sessionsPerWeek;
